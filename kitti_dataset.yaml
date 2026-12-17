@@ -1,0 +1,15 @@
+# KITTI 8 类道路目标检测数据集配置（供 ultralytics 训练/验证使用）
+path: D:/pythonproject/wuren/dataset
+train: images/train
+val: images/val
+
+nc: 8
+names:
+  0: Car
+  1: Pedestrian
+  2: Van
+  3: Cyclist
+  4: Truck
+  5: Misc
+  6: Tram
+  7: Person_sitting

@@ -1,0 +1,33 @@
+{
+  "total_images": 150,
+  "road_categories": [
+    "highway",
+    "urban_street",
+    "residential",
+    "intersection",
+    "parking_lot",
+    "bridge",
+    "tunnel",
+    "rural_road"
+  ],
+  "category_mapping": {
+    "highway": 0,
+    "urban_street": 1,
+    "residential": 2,
+    "intersection": 3,
+    "parking_lot": 4,
+    "bridge": 5,
+    "tunnel": 6,
+    "rural_road": 7
+  },
+  "image_format": "JPEG",
+  "image_size": [
+    640,
+    480
+  ],
+  "data_type": "road_scene_placeholder",
+  "created_date": "2024-12-11",
+  "description": "道路场景图像数据集，包含8种不同类型道路环境",
+  "usage": "用于无人驾驶目标检测系统的道路场景理解",
+  "note": "这是演示用的占位数据，实际部署时需要替换为真实道路图片"
+}

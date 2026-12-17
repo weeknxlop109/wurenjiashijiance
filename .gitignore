@@ -1,0 +1,14 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# 训练中间产物（保留 best.pt，跳过 last.pt 以控制仓库体积）
+runs/detect/runs/kitti/v8s_finetune/weights/last.pt
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+{
+  "dataset_name": "Real Road Scene Detection Dataset",
+  "total_images": 150,
+  "image_format": "JPEG",
+  "sources": [
+    "BDD100K 真实行车记录仪帧（256x256）",
+    "KITTI 道路场景原图（1242x375）",
+    "Unsplash 城市道路实景（640x480）"
+  ],
+  "classes": {
+    "0": "Car",
+    "1": "Pedestrian",
+    "2": "Van",
+    "3": "Cyclist",
+    "4": "Truck",
+    "5": "Misc",
+    "6": "Tram",
+    "7": "Person_sitting"
+  },
+  "labels": "由 YOLOv8n(COCO 预训练) 检测并经 COCO→KITTI 类别映射生成（YOLO 格式）",
+  "splits": {
+    "train": 120,
+    "val": 30
+  },
+  "last_updated": "2026-12-17",
+  "note": "全部为真实道路照片，已替换原有占位图；类别映射：car→Car, person→Pedestrian, bus→Van, bicycle/motorcycle→Cyclist, truck→Truck, traffic light/stop sign→Misc, train→Tram"
+}
